@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "315077639424",
+    "project_id": "authdemo-a14c6",
+    "storage_bucket": "authdemo-a14c6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:315077639424:android:012c256aa31274afe1c7e5",
+        "android_client_info": {
+          "package_name": "com.example.alert_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBzFDXZoIrYdvsJfPkA5ShZNaK6xtzRW0E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
